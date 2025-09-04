@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Mawlud ✨</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(to bottom, #0d1b2a, #1b263b, #415a77);
+      color: white;
+      overflow: hidden;
+    }
+
+    /* Bannière en haut */
+    .banner {
+      font-size: 2.5rem;
+      font-weight: bold;
+      padding: 20px;
+      background: linear-gradient(to right, #ffd700, #ffcc00, #ffaa00);
+      color: #0d1b2a;
+      text-shadow: 0 0 5px white;
+      border-radius: 15px;
+      margin: 20px auto;
+      width: fit-content;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    /* Texte principal */
+    h1 {
+      font-size: 3rem;
+      margin-top: 10vh;
+      animation: glow 2s infinite alternate;
+    }
+    p {
+      font-size: 1.5rem;
+      margin-top: 20px;
+      color: #ffd700;
+    }
+
+    @keyframes glow {
+      from { text-shadow: 0 0 10px #ffd700, 0 0 20px #ffd700; }
+      to   { text-shadow: 0 0 20px #ffcc00, 0 0 40px #ffcc00; }
+    }
+
+    /* Lune */
+    .moon {
+      position: absolute;
+      top: 50px;
+      right: 50px;
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      background: #fff;
+      box-shadow: 0 0 40px #fff;
+    }
+
+    /* Étoiles */
+    .star {
+      position: absolute;
+      background: #fff;
+      border-radius: 50%;
+      width: 4px;
+      height: 4px;
+      animation: twinkle 2s infinite;
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Bannière -->
+  <div class="banner">🌙✨ Happy Mawlud ✨🌙</div>
+
+  <!-- Lune -->
+  <div class="moon"></div>
+
+  <!-- Texte -->
+  <h1>🌙 Joyeuse célébration du Mawlud 🌙</h1>
+  <p>Que cette nuit sacrée vous apporte paix, bénédictions et bonheur ✨</p>
+
+  <!-- Script pour les étoiles -->
+  <script>
+    for(let i=0; i<50; i++) {
+      let star = document.createElement("div");
+      star.className = "star";
+      star.style.top = Math.random() * window.innerHeight + "px";
+      star.style.left = Math.random() * window.innerWidth + "px";
+      document.body.appendChild(star);
+    }
+  </script>
+</body>
+</html>
